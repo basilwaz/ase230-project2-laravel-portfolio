@@ -43,3 +43,7 @@ Open the [test client](http://localhost:8000/test_client.html) through nginx and
 ## Stop or reset
 
 Run `docker compose down` to stop the containers and keep the data. Use `docker compose down -v` only if you want to erase the database. Run `bash setup.sh` to start again.
+
+The [GitHub Actions check](https://github.com/basilwaz/ase230-project2-laravel-portfolio/actions/runs/48928446870) also ran setup twice on a new Ubuntu runner. It used the default host port 8000. Both movies appeared once after the second run.
+
+![Successful API and Hugo build check with the port 8000 response](/images/actions-check.png)
