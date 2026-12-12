@@ -20,7 +20,7 @@ Verification draft for student review. The numbers below are an estimate from ch
 - Code repository: https://github.com/basilwaz/ase230-project2-laravel-portfolio
 - Hugo repository (`yourusername.github.io`): https://github.com/basilwaz/basilwaz.github.io
 - Published site URL: https://basilwaz.github.io/
-- ZIP file name and size: project2.zip (441 KiB, rounded)
+- ZIP file name and size: project2.zip (442 KiB, rounded)
 - Screenshot paths (deployment, Actions run, published site): `presentation/static/images/deployment.png`, `actions-check.png` and `browser-tests.png` in the same folder. The Actions screenshot covers API and Hugo checks. The same folder contains `pages-action.png` for the successful Hugo deployment and `before.png` and `after.png` for the published homepage.
 
 ---
