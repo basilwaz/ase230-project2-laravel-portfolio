@@ -1,0 +1,33 @@
+name: movie-collection
+services:
+  mysql:
+    build: ./docker/mysql
+    env_file: .env
+    volumes:
+      - movie-data:/var/lib/mysql
+    healthcheck:
+      test: ["CMD-SHELL", "mysqladmin ping -h 127.0.0.1 --silent"]
+      interval: 5s
+      timeout: 4s
+      retries: 24
+      start_period: 30s
+
+  php:
+    build: ./docker/php
+    volumes:
+      - ./laravel:/var/www/html
+    depends_on:
+      mysql:
+        condition: service_healthy
+
+  nginx:
+    build: ./docker/nginx
+    ports:
+      - "127.0.0.1:${API_PORT:-8000}:8000"
+    volumes:
+      - ./laravel/public:/var/www/html/public:ro
+    depends_on:
+      - php
+
+volumes:
+  movie-data:

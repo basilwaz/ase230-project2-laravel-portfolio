@@ -1,0 +1,5 @@
+code/.env
+code/laravel/
+presentation/public/
+presentation/resources/
+presentation/.hugo_build.lock
