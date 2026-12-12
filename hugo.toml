@@ -1,0 +1,8 @@
+baseURL = 'https://basilwaz.github.io/'
+title = 'Basil Wazwaz'
+locale = 'en-us'
+disableKinds = ['taxonomy', 'term']
+[params]
+  github = 'https://github.com/basilwaz'
+[markup.highlight]
+  style = 'github-dark'

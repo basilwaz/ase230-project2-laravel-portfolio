@@ -1,0 +1,24 @@
+* { box-sizing: border-box }
+body { max-width: 940px; margin: auto; padding: 0 5%; color: #142b44; background: #fcf9f1; font: 18px/1.6 system-ui, sans-serif }
+header, nav, .ticket { display: flex; align-items: center; flex-wrap: wrap; gap: 12px 22px }
+header { justify-content: space-between; padding: 26px 0; border-bottom: 2px solid }
+nav, footer { font-size: 15px }
+a { color: #125781; text-underline-offset: 4px }
+header a { color: inherit; text-decoration: none }
+.name { font-size: 21px; font-weight: 800; letter-spacing: -1px }
+a:hover, [aria-current] { color: #aa3822; text-decoration: underline }
+main { margin: 54px 0 }
+.label, small { font: bold 14px monospace; text-transform: uppercase; letter-spacing: 1px }
+.label { color: #aa3822 }
+h1, h2, strong { font-family: Georgia, serif; line-height: 1.1 }
+h1 { font-size: clamp(40px, 7vw, 70px); letter-spacing: -.045em; margin: 14px 0 24px }
+h2 { margin-top: 42px }
+h3 { margin: 34px 0 10px; font-size: 19px }
+.ticket { margin: 34px 0; gap: 0; background: #173e60; color: white; border-block: 8px dashed #fcf9f1 }
+.ticket div { padding: 32px; flex: 1 1 280px; outline: 1px dashed #fcf9f1 }
+.ticket strong { display: block; font-size: 34px; margin: 12px 0 }
+.ticket small { color: #ffcc8b }
+pre { background: #132738; color: white; padding: 16px; overflow: auto; font-size: 15px }
+p, li { overflow-wrap: anywhere }
+img { max-width: 100%; height: auto; border: 1px solid #c9ced1 }
+footer { padding: 24px 0; border-top: 1px solid }
