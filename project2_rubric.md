@@ -2,7 +2,7 @@
 
 **Total: 100 points**
 
-Verification draft for student review. The numbers below are an estimate from checks run on December 12, 2026. The instructor determines partial credit. Personal statements are left for Basil to confirm. The Pages repository and live evidence are pending.
+Verification draft for student review. The numbers below are an estimate from checks run on December 12, 2026. The instructor determines partial credit. Personal statements are left for Basil to confirm.
 
 > Submit **one ZIP file** that contains everything, including this completed rubric and your `README.md`. **If the rubric or `README.md` is missing, the submission cannot be graded.**
 
@@ -18,10 +18,10 @@ Verification draft for student review. The numbers below are an estimate from ch
 ## Links
 
 - Code repository: https://github.com/basilwaz/ase230-project2-laravel-portfolio
-- Hugo repository (`yourusername.github.io`): Target https://github.com/basilwaz/basilwaz.github.io (pending). Prepared source at https://github.com/basilwaz/ase230-project2-laravel-portfolio/tree/hugo-source
-- Published site URL: https://basilwaz.github.io/ (pending)
-- ZIP file name and size: project2.zip (228 KiB, rounded)
-- Screenshot paths (deployment, Actions run, published site): `presentation/static/images/deployment.png`, `actions-check.png` and `browser-tests.png` in the same folder. The Actions screenshot covers API and Hugo checks. The Pages deployment and live screenshots still need to be captured.
+- Hugo repository (`yourusername.github.io`): https://github.com/basilwaz/basilwaz.github.io
+- Published site URL: https://basilwaz.github.io/
+- ZIP file name and size: project2.zip (441 KiB, rounded)
+- Screenshot paths (deployment, Actions run, published site): `presentation/static/images/deployment.png`, `actions-check.png` and `browser-tests.png` in the same folder. The Actions screenshot covers API and Hugo checks. The same folder contains `pages-action.png` for the successful Hugo deployment and `before.png` and `after.png` for the published homepage.
 
 ---
 
@@ -65,15 +65,13 @@ Verification draft for student review. The numbers below are an estimate from ch
 | Project 1 documents converted to Hugo pages: API tutorial (every endpoint with a request and a response) and Deployment (`setup.sh`, three containers, screenshot) | 10 | [10/10] |
 | Home, About, and Projects pages describe **my own work** (no sample names or links) | 5 | [5/5] |
 | Complete Hugo source and `.github/workflows/hugo.yml` are on GitHub; `hugo --minify` builds all pages without `-D` | 10 | [10/10] |
-| Site is published and the required pages are reachable (Actions run and site screenshots) | 3 | [0/3] |
-| A second content change appeared on the live site | 2 | [0/2] |
+| Site is published and the required pages are reachable (Actions run and site screenshots) | 3 | [3/3] |
+| A second content change appeared on the live site | 2 | [2/2] |
 
 - Page file names: Under presentation/content/ the files are _index.md, about.md, projects/_index.md, projects/api-tutorial.md and projects/docker-deployment.md.
-- Course workflow adapted: Module 3, 3_Github_io/3_Github_io_Hugo_Deployment/workflows/hugo.yml. All five pages built with hugo --minify. The full source and workflow are on the hugo-source branch. No points counted yet for live publication or the follow-up update.
+- Course workflow adapted: Module 3, 3_Github_io/3_Github_io_Hugo_Deployment/workflows/hugo.yml. All five pages built with hugo --minify. The Hugo repository uses main and GitHub Actions. [Run 48929324890](https://github.com/basilwaz/basilwaz.github.io/actions/runs/48929324890) published the sentence explaining genre deletion. All five pages returned HTTP 200 before and after the change.
 
 ---
-
-The 10 source/build points above assume the prepared root layout on GitHub qualifies. The assignment also requires a separate repository, so those points remain uncertain until publication.
 
 ## Final Checklist
 
@@ -96,5 +94,5 @@ The 10 source/build points above assume the prepared root layout on GitHub quali
 | Laravel REST API | 35 | [35/35] |
 | API Tests | 10 | [10/10] |
 | Docker, NGINX, and `setup.sh` | 25 | [25/25] |
-| Hugo and GitHub Actions | 30 | [25/30] |
-| **Total** | **100** | [95/100] |
+| Hugo and GitHub Actions | 30 | [30/30] |
+| **Total** | **100** | [100/100] |

@@ -51,10 +51,11 @@ From `code/` run `docker compose down` to keep your movies. Run `docker compose 
 ## Portfolio
 
 - [Code repository](https://github.com/basilwaz/ase230-project2-laravel-portfolio)
-- [Hugo source ready to publish](https://github.com/basilwaz/ase230-project2-laravel-portfolio/tree/hugo-source)
-- [Target Hugo repository](https://github.com/basilwaz/basilwaz.github.io) and [target site](https://basilwaz.github.io/) are pending publication.
+- [Live portfolio](https://basilwaz.github.io/) and [Hugo repository](https://github.com/basilwaz/basilwaz.github.io)
+- [Pages deployment](https://github.com/basilwaz/basilwaz.github.io/actions/runs/48929271135) and [second content deployment](https://github.com/basilwaz/basilwaz.github.io/actions/runs/48929324890)
+- [Actions screenshot](presentation/static/images/pages-action.png), [original homepage](presentation/static/images/before.png) and [updated homepage](presentation/static/images/after.png)
 
-From the project root run `cd presentation` and `hugo --minify`. Use `hugo server` to preview. In the submission the workflow folder and gitignore have no leading dots. The `hugo-source` branch has both renamed and all the Hugo files at the root.
+From the project root run `cd presentation` and `hugo --minify`. Use `hugo server` to preview. The submission uses `github/` and `gitignore` without leading dots. In the site repository, the Hugo files are at the root and the two names are `.github/` and `.gitignore`. Push to main there to publish changes through GitHub Actions.
 
 ## Sources and Adaptations
 
@@ -69,8 +70,6 @@ Paths below are relative to the linked course folders.
 - Laravel's generated `bootstrap/app.php` was adjusted to register the API routes, JSON middleware and JSON error handling. [Laravel documentation](https://laravel.com/docs/13.x) covers routing, validation and Eloquent.
 - OpenAI Codex helped write and adapt the Laravel code, setup scripts, tests, Hugo pages, plan and documentation. It ran checks, debugged Docker setup and prepared the verification evidence. The personal self-assessment and submission decision belong to the student.
 
-### Finish publication from a local clone
+## Rebuild the submission
 
-The optional `publish.sh` helper is in the code repository. It needs Git, curl and GitHub CLI authenticated as basilwaz with repository and workflow access. Run `gh auth setup-git` and `bash publish.sh` from the repository root. This creates the public site repository if missing, pushes the prepared branch to main, enables Pages through Actions, checks the live pages and pushes a second sentence. It stops if the target repository already contains work. The helper was syntax checked only because this cloud connection cannot create repositories or change Pages settings.
-
-Save the Pages run and site screenshots in `presentation/static/images/`, sync the updated homepage, and update the links, plan and rubric before making the final ZIP. Run `bash package.sh` in the code repository to rebuild and check `project2.zip` after changes. The helper requires zip and unzip.
+Run `bash package.sh` from the code repository root after edits. This script uses zip and unzip to package the required folders and check for hidden files.

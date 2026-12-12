@@ -14,13 +14,13 @@ The starting point is the Project 1 movie collection. Keep the ten endpoints and
 | 4 | Put nginx, PHP and MySQL in Compose | MySQL health check gates PHP startup |
 | 5 | Test a clean install and rerun | Both passed on December 12, 2026. Two seed movies remained after the second run. |
 | 6 | Turn the Marp guides into Hugo pages | All five pages built and passed mobile and desktop layout checks |
-| 7 | Publish the site and make a second change | Pending access to the separate Pages repository |
+| 7 | Publish the site and make a second change | Published on December 12, 2026. All five URLs passed before and after the update. |
 
 ## Milestones
 
 1. **API** — Verify a full edit by reading the movie back. Delete the movie before its genre and check both IDs return 404.
 2. **Deployment** — Keep source files in api-src. The first setup version created a temporary PHP container for each run. Using the running PHP service reduced disk use and passed a second setup.
-3. **Portfolio** — Build without drafts. Publish from main with GitHub Actions, check all five URLs, change one home page sentence and verify it appears online. Save screenshots of the Pages run and live site.
+3. **Portfolio** — After the first deployment, the default branch build replaced the site with a 404. Switching the Pages source to GitHub Actions and rerunning Hugo fixed it. Commit [d222878](https://github.com/basilwaz/basilwaz.github.io/commit/d222878) then replaced a general sentence with the rule for deleting a genre. The updated sentence appeared on the live homepage.
 4. **Canvas** — Confirm the course deadline, review the self-assessment and check the final ZIP for hidden files before uploading.
 
 No original HW4 schedule was supplied. This update records the work in order. The Canvas submission date is still open.
