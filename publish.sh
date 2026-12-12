@@ -38,6 +38,7 @@ wait_for_page() {
     echo "Check https://github.com/$repo/actions for deployment errors."
     exit 1
 }
+gh api -X POST "repos/$repo/actions/workflows/hugo.yml/dispatches" -f ref=main
 wait_for_page "Movie Collection API"
 for page in about projects projects/api-tutorial projects/docker-deployment; do
     curl -fsSL "$url/$page/" >/dev/null

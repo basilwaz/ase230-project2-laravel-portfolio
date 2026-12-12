@@ -73,4 +73,4 @@ Paths below are relative to the linked course folders.
 
 The optional `publish.sh` helper is in the code repository. It needs Git, curl and GitHub CLI authenticated as basilwaz with repository and workflow access. Run `gh auth setup-git` and `bash publish.sh` from the repository root. This creates the public site repository if missing, pushes the prepared branch to main, enables Pages through Actions, checks the live pages and pushes a second sentence. It stops if the target repository already contains work. The helper was syntax checked only because this cloud connection cannot create repositories or change Pages settings.
 
-Save the Pages run and site screenshots in `presentation/static/images/`, sync the updated homepage, and update the links, plan and rubric before making the final ZIP.
+Save the Pages run and site screenshots in `presentation/static/images/`, sync the updated homepage, and update the links, plan and rubric before making the final ZIP. Run `bash package.sh` in the code repository to rebuild and check `project2.zip` after changes. The helper requires zip and unzip.
