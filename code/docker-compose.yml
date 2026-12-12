@@ -14,8 +14,13 @@ services:
 
   php:
     build: ./docker/php
+    environment:
+      MYSQL_DATABASE: ${MYSQL_DATABASE}
+      MYSQL_USER: ${MYSQL_USER}
+      MYSQL_PASSWORD: ${MYSQL_PASSWORD}
     volumes:
       - ./laravel:/var/www/html
+      - ./api-src:/source:ro
     depends_on:
       mysql:
         condition: service_healthy

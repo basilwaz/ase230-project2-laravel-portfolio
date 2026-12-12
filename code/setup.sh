@@ -9,8 +9,8 @@ docker compose build
 mkdir -p laravel
 
 # Use PHP and Composer inside Docker, including on the first run.
-docker compose run --rm --no-deps -T -e COMPOSER_ALLOW_SUPERUSER=1 \
-    --env-from-file .env -v "$PWD/api-src:/source:ro" php sh -es <<'INSTALL'
+docker compose up -d --wait --wait-timeout 180 mysql php
+docker compose exec -T -e COMPOSER_ALLOW_SUPERUSER=1 php sh -es <<'INSTALL'
 if [ ! -f artisan ]; then
     composer create-project laravel/laravel . "^13.0" --no-install --no-scripts --no-interaction
 fi

@@ -1,0 +1,28 @@
+name: Check movie API and Hugo
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - name: Start Docker twice and test all routes
+        working-directory: code
+        run: |
+          bash setup.sh
+          bash setup.sh
+          docker compose ps
+          curl -fsS http://localhost:8000/api/movies
+          bash test_curl.sh
+      - name: Build the portfolio
+        working-directory: presentation
+        run: |
+          curl -fsSL https://github.com/gohugoio/hugo/releases/download/v0.167.0/hugo_0.167.0_linux-amd64.tar.gz | tar xz hugo
+          ./hugo --minify
+          for page in . about projects projects/api-tutorial projects/docker-deployment; do
+            test -s "public/$page/index.html"
+          done

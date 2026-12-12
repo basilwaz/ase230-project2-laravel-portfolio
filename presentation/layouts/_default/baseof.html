@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>{{ .Title }} | {{ .Site.Title }}</title>
+  <link rel="stylesheet" href="{{ "style.css" | relURL }}">
+</head>
+<body>
+  <header>
+    <a class="name" href="{{ .Site.Home.RelPermalink }}">{{ .Site.Title }}</a>
+    <nav>
+      {{ range slice "/" "/about" "/projects" "/projects/api-tutorial" "/projects/docker-deployment" }}
+        {{ with $.Site.GetPage . }}
+          <a href="{{ .RelPermalink }}" {{ if eq $.RelPermalink .RelPermalink }}aria-current="page"{{ end }}>{{ .LinkTitle }}</a>
+        {{ end }}
+      {{ end }}
+    </nav>
+  </header>
+  <main>
+    <div class="label">ASE 230 &nbsp; / &nbsp; Project 2</div>
+    <h1>{{ .Title }}</h1>
+    {{ block "main" . }}{{ end }}
+  </main>
+  <footer>{{ .Site.Title }} &nbsp; · &nbsp; <a href="{{ .Site.Params.github }}">GitHub</a></footer>
+</body>
+</html>

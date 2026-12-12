@@ -1,0 +1,15 @@
+{{ define "main" }}
+  {{ .Content }}
+  {{ if .IsHome }}
+    <div class="ticket">
+      <div><small>01 &nbsp; / &nbsp; Science Fiction</small><strong>Interstellar</strong>2014</div>
+      <div><small>02 &nbsp; / &nbsp; Animation</small><strong>Spirited Away</strong>2001</div>
+    </div>
+    <p>Both movies come with the database. <a href="{{ "projects/api-tutorial/" | relURL }}">Try the API →</a></p>
+  {{ else }}
+    {{ range .Pages }}
+      <h2><a href="{{ .RelPermalink }}">{{ .Title }}</a></h2>
+      <p>{{ .Description }}</p>
+    {{ end }}
+  {{ end }}
+{{ end }}
